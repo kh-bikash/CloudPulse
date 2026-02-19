@@ -249,7 +249,15 @@ Multi-tenant SaaS mode
 
 RBAC support
 
+---
 🪪 License
 
 Internal Enterprise License
 Portfolio & Demonstration Use Only
+
+---
+
+👨‍💻 Author
+
+Bikash Kh
+Enterprise Backend & Distributed Systems Developer
