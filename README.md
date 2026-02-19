@@ -191,6 +191,8 @@ Optimization recommendations
 
 Bill predictions
 
+```
+
 📁 Project Structure
 CloudPulse/
 ├── backend/
@@ -207,6 +209,7 @@ CloudPulse/
 │
 ├── docker-compose.yml
 └── README.md
+```
 
 🎯 Why This Project Stands Out
 
